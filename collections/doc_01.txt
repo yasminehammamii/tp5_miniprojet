@@ -1,0 +1,6 @@
+Document numéro 1
+==============================
+
+Ce document traite de programmation.
+
+Fin du document.

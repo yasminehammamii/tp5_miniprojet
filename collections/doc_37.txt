@@ -1,0 +1,6 @@
+Document numéro 37
+==============================
+
+Ce document traite de sécurité.
+
+Fin du document.

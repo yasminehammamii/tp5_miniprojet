@@ -1,0 +1,7 @@
+Document numéro 10
+==============================
+
+Ce document traite de intelligence.
+
+Python est un langage de programmation très utilisé en science des données.
+Fin du document.

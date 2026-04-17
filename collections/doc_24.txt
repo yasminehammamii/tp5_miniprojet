@@ -1,0 +1,7 @@
+Document numéro 24
+==============================
+
+Ce document traite de interface.
+
+Le langage Python permet de faire du machine learning efficacement.
+Fin du document.

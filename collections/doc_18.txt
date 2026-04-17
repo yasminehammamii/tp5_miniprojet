@@ -1,0 +1,7 @@
+Document numéro 18
+==============================
+
+Ce document traite de programmation.
+
+Le langage Python permet de faire du machine learning efficacement.
+Fin du document.

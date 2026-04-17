@@ -1,0 +1,8 @@
+Document numéro 30
+==============================
+
+Ce document traite de mobile.
+
+Python est un langage de programmation très utilisé en science des données.
+Le langage Python permet de faire du machine learning efficacement.
+Fin du document.

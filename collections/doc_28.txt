@@ -1,0 +1,6 @@
+Document numéro 28
+==============================
+
+Ce document traite de base de données.
+
+Fin du document.

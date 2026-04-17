@@ -1,0 +1,6 @@
+Document numéro 22
+==============================
+
+Ce document traite de gestion.
+
+Fin du document.

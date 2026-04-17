@@ -1,0 +1,7 @@
+Document numéro 6
+==============================
+
+Ce document traite de réseaux.
+
+Le langage Python permet de faire du machine learning efficacement.
+Fin du document.

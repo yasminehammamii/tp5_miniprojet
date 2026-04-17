@@ -1,0 +1,7 @@
+Document numéro 12
+==============================
+
+Ce document traite de web.
+
+Le langage Python permet de faire du machine learning efficacement.
+Fin du document.

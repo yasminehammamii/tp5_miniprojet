@@ -1,0 +1,7 @@
+Document numéro 27
+==============================
+
+Ce document traite de intelligence.
+
+Le langage Python permet de faire du machine learning efficacement.
+Fin du document.

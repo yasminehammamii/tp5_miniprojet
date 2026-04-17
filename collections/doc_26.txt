@@ -1,0 +1,6 @@
+Document numéro 26
+==============================
+
+Ce document traite de cloud.
+
+Fin du document.

@@ -1,0 +1,7 @@
+Document numéro 21
+==============================
+
+Ce document traite de big data.
+
+Le langage Python permet de faire du machine learning efficacement.
+Fin du document.

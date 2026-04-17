@@ -1,0 +1,6 @@
+Document numéro 8
+==============================
+
+Ce document traite de virtuelle.
+
+Fin du document.

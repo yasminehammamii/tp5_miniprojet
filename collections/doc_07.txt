@@ -1,0 +1,6 @@
+Document numéro 7
+==============================
+
+Ce document traite de interface.
+
+Fin du document.

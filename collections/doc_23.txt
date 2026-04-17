@@ -1,0 +1,6 @@
+Document numéro 23
+==============================
+
+Ce document traite de réseaux.
+
+Fin du document.

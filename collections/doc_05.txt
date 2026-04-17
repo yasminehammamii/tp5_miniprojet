@@ -1,0 +1,7 @@
+Document numéro 5
+==============================
+
+Ce document traite de gestion.
+
+Python est un langage de programmation très utilisé en science des données.
+Fin du document.

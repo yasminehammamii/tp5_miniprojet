@@ -1,0 +1,6 @@
+Document numéro 2
+==============================
+
+Ce document traite de machine learning.
+
+Fin du document.

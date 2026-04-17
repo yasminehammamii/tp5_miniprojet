@@ -1,0 +1,6 @@
+Document numéro 29
+==============================
+
+Ce document traite de web.
+
+Fin du document.
